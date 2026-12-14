@@ -65,46 +65,36 @@ Key Performance Indicators (KPIs)
 * Total Stroke Cases: 249
 * Male Stroke Cases: 108
 * Female Stroke Cases: 141
+Interactive Filters
 
-## Dashboard Visualizations
+## Interactive filters
+-   Gender
+-   Age Group
+-   Hypertension
+-   Heart Disease
+-   Smoking Status
 
-The dashboard includes the following charts:
+## Visualizations
 
-1. Stroke Cases by Age Group – Clustered Column Chart
-2. Stroke Cases by Gender – Donut Chart
-3. Stroke Cases by Smoking Status – Bar Chart
-4. Stroke Cases by Hypertension – Bar Chart
-5. Stroke Cases by Heart Disease – Pie Chart
-6. Stroke Cases by Residence Type – Bar Chart
+1.  *Treemap -- Stroke Cases by Age Group:* compares stroke cases
+    across age groups.
+2.  *Scatter Chart -- Age vs Average Glucose Level:* displays age
+    against average glucose level.
+3.  *Funnel Chart -- Stroke Cases by Smoking Status:* compares stroke
+    cases across smoking-status categories.
+4.  *Waterfall Chart -- Stroke Cases by Heart Disease:* shows stroke
+    cases by heart-disease status.
+5.  *Decomposition Tree -- Stroke Cases by Risk Factors:* explores
+    stroke cases by heart disease, hypertension, gender, and age group.
 
- ## Drill Down and Drill Up
-
-Used the Age Group and Age fields to explore patient age details at different levels.
-
-* Drill Down: View detailed age information within an age group.
-* Drill Up: Return to the Age Group level.
 
 ## Dashboard Features
 
-* Interactive data filtering.
-* Comparison of stroke cases by gender.
-* Analysis by age group.
-* Exploration of smoking status.
-* Analysis of hypertension and heart disease.
-* Interactive drill-down exploration.
-
-
-## Interactive Features
-
-* Gender slicer
-* Age Group slicer
-* Smoking Status slicer
-* Age Group and Age hierarchy for exploring patient age details through Drill Down and Drill Up.
-
-
-## Dashboard Design
-
-The dashboard uses a dark navy background with blue and teal visual elements to provide a clean and professional appearance.
+-   Interactive slicers for filtering patient data
+-   KPI cards for key summary metrics
+-   Multiple chart types for exploring patient and risk-factor data
+-   Decomposition Tree for exploring combinations of risk factors
+-   Blue and teal healthcare-inspired visual styling
 
 ## Project Objective
 
