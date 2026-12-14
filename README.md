@@ -100,3 +100,5 @@ Interactive Filters
 
 The objective of this dashboard is to explore stroke cases and understand how demographic and health-related factors are associated with stroke patients.
 Developed an interactive Power BI dashboard to explore and understand stroke-related patient data through KPI Cards, multiple visualizations, slicers, and drill-down functionality.
+## Dashboard 
+![stroke prediction dashboard](image
